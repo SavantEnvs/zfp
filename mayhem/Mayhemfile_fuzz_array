@@ -1,0 +1,9 @@
+project: savantenvs/zfp
+target: fuzz_array
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_array/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_array
+    libfuzzer: true
+    timeout: 10
